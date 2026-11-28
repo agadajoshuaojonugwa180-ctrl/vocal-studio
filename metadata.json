@@ -1,0 +1,6 @@
+{
+  "name": "Global Voice Studio",
+  "description": "Every Language. Every Story. One Voice Studio. High-fidelity international AI voiceover platform with robust long-form narration, African and international voices, voice cloning, and credit billing.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
